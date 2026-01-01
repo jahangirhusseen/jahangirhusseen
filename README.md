@@ -1,5 +1,5 @@
 <!--- banner --->
-<img src="./Jahangir-Hussen.jpg" alt="banner">
+<img src="./img/Jahangir-Hussen.jpg" alt="banner">
 <br/>
 
 
